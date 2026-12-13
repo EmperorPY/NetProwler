@@ -1,10 +1,10 @@
-# NetProwler V2
+# NetProwler V3
 
 This is a Python project I made while learning Python.
 
 ## What it does
 
-NetProwler is a clean, modern desktop WiFi monitor for Windows. It reads your adapter's live status straight from the `netsh` command and displays it in an easy-to-read dashboard — network name, connection state, signal strength, band, channel, security, and link speeds. One click refreshes everything.
+NetProwler is a clean, modern desktop Wi-Fi monitor for Windows. It reads your adapter's live status straight from the `netsh` command and displays it in an easy-to-read dashboard — network name, connection state, signal strength, band, channel, security, link speeds and more.
 
 ## Features
 
@@ -15,6 +15,9 @@ NetProwler is a clean, modern desktop WiFi monitor for Windows. It reads your ad
 - One-click hard refresh button
 - Clean dark-mode card layout built with CustomTkinter
 - Auto refresh and colour coded symbols for easier understanding
+- Connect/Disconnect Wi-Fi
+- Nearby networks preview
+- Responsive UI 
 
 ## What I learned
 
@@ -22,6 +25,7 @@ NetProwler is a clean, modern desktop WiFi monitor for Windows. It reads your ad
 - How to parse text line-by-line using `.startswith()` and `.split(":", 1)` to pull out just the value
 - How to update many labels at once with `label.configure(text=...)`
 - How to lay out a dashboard with `grid`, `weight`, and `uniform` so cards stretch evenly
+- Threading
 
 ## How to run
 
@@ -34,21 +38,24 @@ NetProwler is a clean, modern desktop WiFi monitor for Windows. It reads your ad
    ```bash
    python NetProwler.py
    ```
-4. **Note:** this app uses Windows' `netsh` command, so it only works on Windows. On non-English Windows, some field names differ — see the note in the code if labels show "—".
+4. **Note:** this app uses Windows' `netsh` command, so it only works on Windows. On non-English Windows, some field names differ.
 
 **Made with:** Python
 
-## Improvements from V1
+## Improvements from V1 and V2
 
 - Colour coded signals
 - Disconnect button
-- Connect button that recieves your input and tries to connect to the given wifi
+- Connect button that recieves your input and tries to connect to the given Wi-Fi
 - Auto refresh every 3 seconds
 - Manual refresh button if a timeout error occurs
+- Threading
+- Nearby networks preview
+- Better error handling and usage guides
+- Compact more sleek design
 
 ## Future improvements
 
-- Add a signal strength progress bar
-- Maybe Graphs
+- Graphs
 
 
